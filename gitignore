@@ -1,0 +1,20 @@
+﻿# Ignore everything
+*
+
+# But keep these folders
+!Controllers/
+!Models/
+
+# Keep Program.cs at the root
+!Program.cs
+
+# Optional: ignore IDE files (Visual Studio)
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Optional: ignore build output
+bin/
+obj/
+
